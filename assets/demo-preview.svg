@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Illustrative render of REFLAY demo mode with invented demo players">
+  <rect width="1280" height="560" fill="#0a0a0f"/>
+  <rect x="40" y="36" width="1200" height="488" rx="18" fill="#11111b" stroke="#ffffff" stroke-opacity="0.12"/>
+  <circle cx="84" cy="78" r="7" fill="#ff4655"/>
+  <text x="104" y="86" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="3" fill="#f2eef2">REFLAY</text>
+  <text x="252" y="86" font-family="Consolas, Menlo, monospace" font-size="16" fill="#ffb35c">DEMO MODE — invented players, no key or log needed</text>
+  <text x="1040" y="86" font-family="Consolas, Menlo, monospace" font-size="16" fill="#8f89a3">Overall ▾</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="18">
+    <text x="84" y="140" fill="#8f89a3">PLAYER</text>
+    <text x="430" y="140" fill="#8f89a3">STAR</text>
+    <text x="560" y="140" fill="#8f89a3">FKDR</text>
+    <text x="690" y="140" fill="#8f89a3">FINALS</text>
+    <text x="830" y="140" fill="#8f89a3">WLR</text>
+    <text x="940" y="140" fill="#8f89a3">BBLR</text>
+    <text x="1040" y="140" fill="#8f89a3">WS</text>
+    <text x="1120" y="140" fill="#8f89a3">THREAT</text>
+    <path d="M84 158H1196" stroke="#ffffff" stroke-opacity="0.1"/>
+    <rect x="72" y="172" width="1136" height="48" rx="8" fill="#ff4655" fill-opacity="0.12"/>
+    <text x="84" y="204" fill="#e8e6f0">DemoAltSniper</text><text x="430" y="204" fill="#e8e6f0">34</text><text x="560" y="204" fill="#ff7a85">8.00</text><text x="690" y="204" fill="#e8e6f0">1,680</text><text x="830" y="204" fill="#e8e6f0">1.11</text><text x="940" y="204" fill="#e8e6f0">2.13</text><text x="1040" y="204" fill="#e8e6f0">12</text><text x="1120" y="204" fill="#ff4655" font-weight="700">HIGH</text>
+    <text x="84" y="260" fill="#ffd479">[MVP++] DemoVeteran</text><text x="430" y="260" fill="#e8e6f0">812</text><text x="560" y="260" fill="#e8e6f0">5.46</text><text x="690" y="260" fill="#e8e6f0">28,400</text><text x="830" y="260" fill="#e8e6f0">2.97</text><text x="940" y="260" fill="#e8e6f0">3.50</text><text x="1040" y="260" fill="#e8e6f0">4</text><text x="1120" y="260" fill="#ffb35c">MED</text>
+    <text x="84" y="316" fill="#7ee2f0">[MVP+] DemoStreaker</text><text x="430" y="316" fill="#e8e6f0">445</text><text x="560" y="316" fill="#e8e6f0">4.55</text><text x="690" y="316" fill="#e8e6f0">13,200</text><text x="830" y="316" fill="#e8e6f0">3.20</text><text x="940" y="316" fill="#e8e6f0">3.59</text><text x="1040" y="316" fill="#6ee2a0">27</text><text x="1120" y="316" fill="#ffb35c">MED</text>
+    <text x="84" y="372" fill="#7ee2f0">[MVP+] DemoRegular</text><text x="430" y="372" fill="#e8e6f0">267</text><text x="560" y="372" fill="#e8e6f0">3.00</text><text x="690" y="372" fill="#e8e6f0">5,400</text><text x="830" y="372" fill="#e8e6f0">1.50</text><text x="940" y="372" fill="#e8e6f0">2.23</text><text x="1040" y="372" fill="#e8e6f0">2</text><text x="1120" y="372" fill="#9b96af">LOW</text>
+    <text x="84" y="428" fill="#6ee2a0">[VIP] DemoCasual</text><text x="430" y="428" fill="#e8e6f0">88</text><text x="560" y="428" fill="#e8e6f0">0.75</text><text x="690" y="428" fill="#e8e6f0">540</text><text x="830" y="428" fill="#e8e6f0">0.52</text><text x="940" y="428" fill="#e8e6f0">0.64</text><text x="1040" y="428" fill="#e8e6f0">0</text><text x="1120" y="428" fill="#9b96af">LOW</text>
+  </g>
+  <path d="M84 462H1196" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="84" y="498" font-family="Consolas, Menlo, monospace" font-size="16" fill="#8f89a3">Illustrative render of the built-in demo fixtures (src/demo.rs) — not a screenshot. Real UI: run it and hit Demo.</text>
+</svg>
