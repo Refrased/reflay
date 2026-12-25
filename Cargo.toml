@@ -2,8 +2,13 @@
 name = "reflay"
 version = "0.1.0"
 edition = "2021"
-description = "REFLAY - personal Hypixel Bedwars overlay (made by refrased)"
+description = "REFLAY — a dark, glassy Hypixel Bedwars stats overlay in Rust (egui): /who roster, transparent threat score, session stats. Bring your own Hypixel API key; none is embedded."
 license = "MIT"
+repository = "https://github.com/Refrased/reflay"
+homepage = "https://refrased.dev"
+readme = "README.md"
+keywords = ["hypixel", "bedwars", "overlay", "minecraft", "egui"]
+categories = ["games", "gui"]
 
 [[bin]]
 name = "reflay"
