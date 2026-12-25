@@ -1,4 +1,8 @@
 /target
 *.log
+# Local config/session can contain the user's Hypixel API key — never commit.
 keys.json
 config.json
+session.json
+crash.log
+.env
